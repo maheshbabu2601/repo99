@@ -1,3 +1,3 @@
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/maheshbabu2601/repo99
+cd https://github.com/maheshbabu2601/repo99/edit/main/commit1
 dbt init sample_project
